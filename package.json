@@ -1,0 +1,36 @@
+{
+  "name": "pxl",
+  "version": "1.0.0",
+  "description": "🎨 Terminal pixel art editor — draw, color, and export pixel art right in your terminal. Zero dependencies.",
+  "main": "src/canvas.js",
+  "bin": {
+    "pxl": "./bin/pxl.js"
+  },
+  "scripts": {
+    "start": "node bin/pxl.js",
+    "demo": "node bin/pxl.js --demo"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "keywords": [
+    "pixel-art",
+    "terminal",
+    "cli",
+    "editor",
+    "drawing",
+    "ascii-art",
+    "png",
+    "svg",
+    "ansi",
+    "tui",
+    "creative",
+    "zero-dependencies"
+  ],
+  "author": "nadonghuang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
